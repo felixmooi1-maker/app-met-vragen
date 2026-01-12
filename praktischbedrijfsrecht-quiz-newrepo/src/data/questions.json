@@ -1,0 +1,1955 @@
+{
+  "chapters": [
+    {
+      "id": 3,
+      "number": 3,
+      "title": "Overeenkomst"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "title": "Koop en non-conformiteit"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "title": "Onrechtmatige daad"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "title": "Productaansprakelijkheid"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "title": "Personeel"
+    }
+  ],
+  "questions": [
+    {
+      "id": 3001,
+      "chapterId": 3,
+      "text": "Een overeenkomst komt tot stand door:",
+      "options": {
+        "A": "aanbod en aanvaarding",
+        "B": "inschrijving in het handelsregister",
+        "C": "betaling en levering",
+        "D": "een schriftelijk contract"
+      },
+      "correct": "A",
+      "explanation": "Hoofdregel: aanbod + aanvaarding."
+    },
+    {
+      "id": 3002,
+      "chapterId": 3,
+      "text": "Wat is een 'uitnodiging om in onderhandeling te treden' meestal juridisch?",
+      "options": {
+        "A": "een bindend aanbod",
+        "B": "een uitnodiging tot het doen van een aanbod",
+        "C": "een aanvaarding",
+        "D": "een ontbinding"
+      },
+      "correct": "B",
+      "explanation": "Reclame/etalage is vaak geen aanbod maar uitnodiging tot aanbod."
+    },
+    {
+      "id": 3003,
+      "chapterId": 3,
+      "text": "Wanneer kan een aanbod in beginsel worden herroepen?",
+      "options": {
+        "A": "altijd, ook na aanvaarding",
+        "B": "tot het moment van aanvaarding, tenzij onherroepelijk",
+        "C": "alleen na ingebrekestelling",
+        "D": "pas na levering"
+      },
+      "correct": "B",
+      "explanation": "Herroeping kan tot aanvaarding, behalve bij onherroepelijk aanbod."
+    },
+    {
+      "id": 3004,
+      "chapterId": 3,
+      "text": "Wat betekent 'onherroepelijk aanbod'?",
+      "options": {
+        "A": "aanbod kan nooit worden aanvaard",
+        "B": "aanbod kan niet worden herroepen gedurende de termijn",
+        "C": "aanbod vervalt automatisch na 24 uur",
+        "D": "aanbod is altijd mondeling"
+      },
+      "correct": "B",
+      "explanation": "Onherroepelijk = niet herroepbaar binnen (afgesproken) termijn."
+    },
+    {
+      "id": 3005,
+      "chapterId": 3,
+      "text": "Welke wilsgebrek leidt tot vernietigbaarheid?",
+      "options": {
+        "A": "nietigheid",
+        "B": "dwaling",
+        "C": "totstandkoming door aanbod",
+        "D": "levering"
+      },
+      "correct": "B",
+      "explanation": "Dwaling is een wilsgebrek dat tot vernietiging kan leiden."
+    },
+    {
+      "id": 3006,
+      "chapterId": 3,
+      "text": "Wat is het effect van vernietiging van een overeenkomst?",
+      "options": {
+        "A": "geen terugwerkende kracht",
+        "B": "werkt terug tot het begin",
+        "C": "alleen voor de toekomst",
+        "D": "alleen bij consumentenkoop"
+      },
+      "correct": "B",
+      "explanation": "Vernietiging werkt in beginsel terug (alsof de overeenkomst er niet was)."
+    },
+    {
+      "id": 3007,
+      "chapterId": 3,
+      "text": "Wat is het verschil tussen nietig en vernietigbaar?",
+      "options": {
+        "A": "nietig bestaat geldig tot vernietiging",
+        "B": "vernietigbaar heeft nooit bestaan",
+        "C": "nietig heeft nooit rechtsgevolg; vernietigbaar totdat vernietigd",
+        "D": "geen verschil"
+      },
+      "correct": "C",
+      "explanation": "Nietig: geen rechtsgevolg. Vernietigbaar: geldig totdat vernietigd."
+    },
+    {
+      "id": 3008,
+      "chapterId": 3,
+      "text": "Wanneer is ingebrekestelling in beginsel nodig?",
+      "options": {
+        "A": "altijd, bij elke tekortkoming",
+        "B": "als nakoming nog mogelijk is en je verzuim wilt laten intreden",
+        "C": "bij overmacht",
+        "D": "bij koop op afstand"
+      },
+      "correct": "B",
+      "explanation": "Bij herstelbare tekortkoming: ingebrekestelling + redelijke termijn."
+    },
+    {
+      "id": 3009,
+      "chapterId": 3,
+      "text": "Wanneer kan verzuim zonder ingebrekestelling intreden?",
+      "options": {
+        "A": "nooit",
+        "B": "als nakoming blijvend onmogelijk is of fatale termijn is afgesproken",
+        "C": "alleen na rechterlijke uitspraak",
+        "D": "alleen bij consumentenkoop"
+      },
+      "correct": "B",
+      "explanation": "Bij blijvende onmogelijkheid of fatale termijn is ingebrekestelling niet nodig."
+    },
+    {
+      "id": 3010,
+      "chapterId": 3,
+      "text": "Welke remedie heeft géén terugwerkende kracht?",
+      "options": {
+        "A": "vernietiging",
+        "B": "ontbinding",
+        "C": "nietigheid",
+        "D": "verrekening"
+      },
+      "correct": "B",
+      "explanation": "Ontbinding werkt voor de toekomst, niet terug."
+    },
+    {
+      "id": 3011,
+      "chapterId": 3,
+      "text": "Opschorting betekent:",
+      "options": {
+        "A": "direct ontbinden",
+        "B": "pas presteren als de ander presteert",
+        "C": "altijd schadevergoeding",
+        "D": "altijd verzuim"
+      },
+      "correct": "B",
+      "explanation": "Opschorting: jouw prestatie uitstellen totdat de ander nakomt."
+    },
+    {
+      "id": 3012,
+      "chapterId": 3,
+      "text": "Schadevergoeding vereist o.a.:",
+      "options": {
+        "A": "alleen schade",
+        "B": "alleen verzuim",
+        "C": "schade + causaal verband + toerekenbaarheid (en vaak verzuim)",
+        "D": "alleen ingebrekestelling"
+      },
+      "correct": "C",
+      "explanation": "Zonder schade en causaliteit geen schadevergoeding."
+    },
+    {
+      "id": 3013,
+      "chapterId": 3,
+      "text": "Causaal verband ontbreekt als:",
+      "options": {
+        "A": "de schade zich ook zonder tekortkoming zou voordoen",
+        "B": "er een contract is",
+        "C": "de wederpartij boos is",
+        "D": "er is betaald"
+      },
+      "correct": "A",
+      "explanation": "Als de schade ook zonder tekortkoming was ontstaan, ontbreekt causaliteit."
+    },
+    {
+      "id": 3014,
+      "chapterId": 3,
+      "text": "Een 'fatale termijn' betekent:",
+      "options": {
+        "A": "termijn is vrijblijvend",
+        "B": "termijn is essentieel; overschrijding leidt direct tot verzuim",
+        "C": "termijn kan altijd worden verlengd",
+        "D": "termijn geldt alleen bij consumenten"
+      },
+      "correct": "B",
+      "explanation": "Fatale termijn: na verstrijken automatisch verzuim."
+    },
+    {
+      "id": 3015,
+      "chapterId": 3,
+      "text": "Welke uitspraak past bij ontbinding?",
+      "options": {
+        "A": "alsof de overeenkomst nooit bestond",
+        "B": "partijen moeten terugleveren alsof nooit gesloten",
+        "C": "beëindigt verplichtingen voor de toekomst; prestaties kunnen ongedaan worden gemaakt",
+        "D": "alleen mogelijk via curator"
+      },
+      "correct": "C",
+      "explanation": "Ontbinding beëindigt voor de toekomst; ongedaanmaking kan volgen."
+    },
+    {
+      "id": 3016,
+      "chapterId": 3,
+      "text": "Wat is 'wanprestatie'?",
+      "options": {
+        "A": "een wilsgebrek",
+        "B": "toerekenbare tekortkoming",
+        "C": "nietigheid",
+        "D": "een offerte"
+      },
+      "correct": "B",
+      "explanation": "Wanprestatie = toerekenbare tekortkoming."
+    },
+    {
+      "id": 3017,
+      "chapterId": 3,
+      "text": "Een tekortkoming kan zijn:",
+      "options": {
+        "A": "alleen helemaal niet nakomen",
+        "B": "alleen te laat nakomen",
+        "C": "niet nakomen, te laat of ondeugdelijk nakomen",
+        "D": "alleen ondeugdelijk"
+      },
+      "correct": "C",
+      "explanation": "Tekortkoming omvat meerdere vormen."
+    },
+    {
+      "id": 3018,
+      "chapterId": 3,
+      "text": "Welke stap komt doorgaans vóór ontbinding bij herstelbare tekortkoming?",
+      "options": {
+        "A": "direct ontbinden zonder melding",
+        "B": "ingebrekestelling met redelijke termijn",
+        "C": "alleen mondeling klagen",
+        "D": "beslag leggen"
+      },
+      "correct": "B",
+      "explanation": "Eerst ingebrekestelling als nakoming nog kan."
+    },
+    {
+      "id": 3019,
+      "chapterId": 3,
+      "text": "Bij een aanbod met termijn geldt:",
+      "options": {
+        "A": "het vervalt na afloop van die termijn",
+        "B": "het blijft altijd gelden",
+        "C": "het is altijd onherroepelijk",
+        "D": "het moet schriftelijk"
+      },
+      "correct": "A",
+      "explanation": "Een aanbod met termijn vervalt na afloop als niet aanvaard."
+    },
+    {
+      "id": 3020,
+      "chapterId": 3,
+      "text": "Een aanvaarding die afwijkt van het aanbod is:",
+      "options": {
+        "A": "een aanvaarding",
+        "B": "een tegenaanbod",
+        "C": "nietig",
+        "D": "altijd vernietigbaar"
+      },
+      "correct": "B",
+      "explanation": "Afwijkende aanvaarding geldt als nieuw aanbod (tegenaanbod)."
+    },
+    {
+      "id": 3021,
+      "chapterId": 3,
+      "text": "Welke stelling klopt het meest?",
+      "options": {
+        "A": "Een overeenkomst vereist altijd een notariële akte",
+        "B": "Een overeenkomst kan mondeling tot stand komen",
+        "C": "Een overeenkomst vereist altijd betaling vooraf",
+        "D": "Een overeenkomst vereist altijd getuigen"
+      },
+      "correct": "B",
+      "explanation": "Vormvrij tenzij wet anders bepaalt."
+    },
+    {
+      "id": 3022,
+      "chapterId": 3,
+      "text": "Wat is een 'rechtshandeling' vereist (art. 3:33 BW)?",
+      "options": {
+        "A": "alleen verklaring",
+        "B": "wil + verklaring",
+        "C": "alleen wil",
+        "D": "alleen schriftelijkheid"
+      },
+      "correct": "B",
+      "explanation": "Wil gericht op rechtsgevolg én verklaring."
+    },
+    {
+      "id": 3023,
+      "chapterId": 3,
+      "text": "Wanneer kan dwaling leiden tot vernietiging?",
+      "options": {
+        "A": "altijd bij spijt",
+        "B": "bij een onjuiste voorstelling van zaken onder voorwaarden",
+        "C": "alleen bij koop op afstand",
+        "D": "alleen bij onvoldoende voorraad"
+      },
+      "correct": "B",
+      "explanation": "Dwaling vereist o.a. causaliteit en toerekenbaarheid volgens regels."
+    },
+    {
+      "id": 3024,
+      "chapterId": 3,
+      "text": "Overmacht betekent:",
+      "options": {
+        "A": "altijd schadevergoeding",
+        "B": "geen toerekenbaarheid van tekortkoming",
+        "C": "altijd verzuim",
+        "D": "altijd ontbinding onmogelijk"
+      },
+      "correct": "B",
+      "explanation": "Overmacht sluit toerekenbaarheid uit."
+    },
+    {
+      "id": 3025,
+      "chapterId": 3,
+      "text": "Bij overmacht kan ontbinding:",
+      "options": {
+        "A": "nooit",
+        "B": "soms wel, afhankelijk van situatie",
+        "C": "altijd nietig",
+        "D": "alleen via UWV"
+      },
+      "correct": "B",
+      "explanation": "Ontbinding kan vaak wel, schadevergoeding meestal niet."
+    },
+    {
+      "id": 3026,
+      "chapterId": 3,
+      "text": "Een aanbod dat de aanbieder niet wilde (geen wil) is:",
+      "options": {
+        "A": "altijd bindend",
+        "B": "niet geldig als wil ontbreekt",
+        "C": "altijd vernietigbaar",
+        "D": "altijd nietig zonder meer"
+      },
+      "correct": "B",
+      "explanation": "Zonder op rechtsgevolg gerichte wil geen geldige rechtshandeling."
+    },
+    {
+      "id": 3027,
+      "chapterId": 3,
+      "text": "Een 'verklaring' kan zijn:",
+      "options": {
+        "A": "alleen schriftelijk",
+        "B": "ook mondeling of door gedraging",
+        "C": "alleen digitaal",
+        "D": "alleen via notaris"
+      },
+      "correct": "B",
+      "explanation": "Verklaring kan in verschillende vormen blijken."
+    },
+    {
+      "id": 3028,
+      "chapterId": 3,
+      "text": "Wat is een praktische valkuil bij reclame-uitingen?",
+      "options": {
+        "A": "denken dat elke advertentie een bindend aanbod is",
+        "B": "denken dat je nooit kunt herroepen",
+        "C": "denken dat je altijd moet leveren ongeacht voorraad",
+        "D": "denken dat aanbod altijd schriftelijk moet"
+      },
+      "correct": "A",
+      "explanation": "Reclame is vaak geen aanbod maar uitnodiging tot aanbod."
+    },
+    {
+      "id": 3029,
+      "chapterId": 3,
+      "text": "Wat is een gevolg van vernietiging voor prestaties?",
+      "options": {
+        "A": "prestaties blijven altijd staan",
+        "B": "ongedaanmakingsverbintenissen kunnen ontstaan",
+        "C": "alleen de koper moet terug",
+        "D": "alleen bij roerende zaken"
+      },
+      "correct": "B",
+      "explanation": "Vernietiging leidt vaak tot ongedaanmaking."
+    },
+    {
+      "id": 3030,
+      "chapterId": 3,
+      "text": "Bij ontbinding door brief geldt:",
+      "options": {
+        "A": "altijd rechter nodig",
+        "B": "je kunt in sommige gevallen buitengerechtelijk ontbinden",
+        "C": "ontbinding is niet mogelijk",
+        "D": "alleen bij notariële akte"
+      },
+      "correct": "B",
+      "explanation": "Ontbinding kan vaak buitengerechtelijk met verklaring."
+    },
+    {
+      "id": 4001,
+      "chapterId": 4,
+      "text": "Non-conformiteit betekent:",
+      "options": {
+        "A": "de zaak voldoet niet aan de overeenkomst",
+        "B": "de koper betaalt te laat",
+        "C": "de verkoper levert te vroeg",
+        "D": "er is altijd garantie"
+      },
+      "correct": "A",
+      "explanation": "De zaak mist eigenschappen die je mocht verwachten."
+    },
+    {
+      "id": 4002,
+      "chapterId": 4,
+      "text": "Bij consumentenkoop geldt in de eerste 6 maanden:",
+      "options": {
+        "A": "koper moet altijd bewijzen",
+        "B": "verkoper moet aantonen dat gebrek er niet was",
+        "C": "geen bewijsregels",
+        "D": "alleen schriftelijk bewijs"
+      },
+      "correct": "B",
+      "explanation": "Bewijslast draait om in eerste 6 maanden bij consumentenkoop."
+    },
+    {
+      "id": 4003,
+      "chapterId": 4,
+      "text": "Welke actie hoort bij non-conformiteit?",
+      "options": {
+        "A": "alleen ontbinding",
+        "B": "herstel of vervanging",
+        "C": "alleen schadevergoeding",
+        "D": "alleen verrekening"
+      },
+      "correct": "B",
+      "explanation": "Koper kan herstel/vervanging etc. vorderen."
+    },
+    {
+      "id": 4004,
+      "chapterId": 4,
+      "text": "Wat gaat voor bij garantie: wet of garantievoorwaarden?",
+      "options": {
+        "A": "altijd garantievoorwaarden",
+        "B": "altijd de wet als garantie beperkt",
+        "C": "altijd fabrikant",
+        "D": "altijd consument"
+      },
+      "correct": "B",
+      "explanation": "Wettelijke rechten gaan voor als bedrijfs-garantie beperkter is."
+    },
+    {
+      "id": 4005,
+      "chapterId": 4,
+      "text": "Een consument kan bij non-conformiteit o.a. kiezen voor:",
+      "options": {
+        "A": "ontslag",
+        "B": "herstel, vervanging, ontbinding, prijsvermindering",
+        "C": "pandrecht",
+        "D": "surseance"
+      },
+      "correct": "B",
+      "explanation": "Dit zijn typische remedies bij non-conformiteit."
+    },
+    {
+      "id": 4006,
+      "chapterId": 4,
+      "text": "Wanneer kan ontbinding bij koop passend zijn?",
+      "options": {
+        "A": "altijd bij elk klein gebrek",
+        "B": "bij een tekortkoming van voldoende gewicht",
+        "C": "nooit bij consumentenkoop",
+        "D": "alleen bij levering"
+      },
+      "correct": "B",
+      "explanation": "Ontbinding vereist voldoende ernstige tekortkoming."
+    },
+    {
+      "id": 4007,
+      "chapterId": 4,
+      "text": "Wie draagt in beginsel het risico na aflevering?",
+      "options": {
+        "A": "altijd verkoper",
+        "B": "altijd koper",
+        "C": "altijd curator",
+        "D": "altijd fabrikant"
+      },
+      "correct": "B",
+      "explanation": "Na aflevering gaat risico doorgaans over op koper (met uitzonderingen)."
+    },
+    {
+      "id": 4008,
+      "chapterId": 4,
+      "text": "Consumentenkoop is:",
+      "options": {
+        "A": "koop tussen twee ondernemers",
+        "B": "koop tussen consument en professionele verkoper",
+        "C": "koop via notaris",
+        "D": "koop van onroerend goed"
+      },
+      "correct": "B",
+      "explanation": "Consument vs professionele verkoper."
+    },
+    {
+      "id": 4009,
+      "chapterId": 4,
+      "text": "Wat is een valkuil bij garantie van 3 maanden?",
+      "options": {
+        "A": "denken dat rechten na 3 maanden altijd weg zijn",
+        "B": "denken dat rechten altijd 2 jaar zijn",
+        "C": "denken dat er nooit bewijs nodig is",
+        "D": "denken dat je niet kunt klagen"
+      },
+      "correct": "A",
+      "explanation": "Wettelijke conformiteit kan langer doorwerken dan commerciële garantie."
+    },
+    {
+      "id": 4010,
+      "chapterId": 4,
+      "text": "Welke stelling klopt?",
+      "options": {
+        "A": "Non-conformiteit moet altijd door verkoper bewezen worden",
+        "B": "Bij consumentenkoop 6 maanden: verkoper bewijst",
+        "C": "Koper hoeft nooit te klagen",
+        "D": "Verkoper hoeft nooit te herstellen"
+      },
+      "correct": "B",
+      "explanation": "In eerste 6 maanden bij consumentenkoop ligt bewijslast bij verkoper."
+    },
+    {
+      "id": 4011,
+      "chapterId": 4,
+      "text": "Herstel betekent:",
+      "options": {
+        "A": "koopprijs terug",
+        "B": "gebrek repareren",
+        "C": "nieuwe zaak leveren",
+        "D": "contract vernietigen"
+      },
+      "correct": "B",
+      "explanation": "Herstel = reparatie."
+    },
+    {
+      "id": 4012,
+      "chapterId": 4,
+      "text": "Vervanging betekent:",
+      "options": {
+        "A": "prijsvermindering",
+        "B": "nieuwe zaak leveren",
+        "C": "contract vernietigen",
+        "D": "schade verhalen op curator"
+      },
+      "correct": "B",
+      "explanation": "Vervanging = nieuwe zaak leveren."
+    },
+    {
+      "id": 4013,
+      "chapterId": 4,
+      "text": "Prijsvermindering is:",
+      "options": {
+        "A": "altijd eerste keuze",
+        "B": "een mogelijke remedie bij non-conformiteit",
+        "C": "alleen bij hypotheek",
+        "D": "alleen bij faillissement"
+      },
+      "correct": "B",
+      "explanation": "Prijsvermindering kan als remedie dienen."
+    },
+    {
+      "id": 4014,
+      "chapterId": 4,
+      "text": "De koper moet bij non-conformiteit meestal:",
+      "options": {
+        "A": "niets doen",
+        "B": "binnen redelijke tijd klagen",
+        "C": "altijd naar rechter",
+        "D": "altijd ontbinden"
+      },
+      "correct": "B",
+      "explanation": "Klaagplicht speelt vaak een rol."
+    },
+    {
+      "id": 4015,
+      "chapterId": 4,
+      "text": "Bij consumentenkoop is de bescherming:",
+      "options": {
+        "A": "minder dan bij B2B",
+        "B": "sterker, o.a. door bewijslastregels",
+        "C": "gelijk",
+        "D": "alleen bij digitale producten"
+      },
+      "correct": "B",
+      "explanation": "Consument krijgt extra bescherming."
+    },
+    {
+      "id": 4016,
+      "chapterId": 4,
+      "text": "Welke is géén typische non-conformiteitsactie?",
+      "options": {
+        "A": "herstel",
+        "B": "vervanging",
+        "C": "opschorting",
+        "D": "ontslag op staande voet"
+      },
+      "correct": "D",
+      "explanation": "Ontslag is arbeidsrecht."
+    },
+    {
+      "id": 4017,
+      "chapterId": 4,
+      "text": "Non-conformiteit ziet op:",
+      "options": {
+        "A": "alleen levertijd",
+        "B": "kwaliteit/eigenschappen van de zaak",
+        "C": "alleen betaling",
+        "D": "alleen eigendom"
+      },
+      "correct": "B",
+      "explanation": "Conformiteit betreft eigenschappen die je mocht verwachten."
+    },
+    {
+      "id": 4018,
+      "chapterId": 4,
+      "text": "Wettelijke garantie betekent:",
+      "options": {
+        "A": "extra service bovenop de wet",
+        "B": "rechten die al uit de wet volgen",
+        "C": "altijd 1 jaar",
+        "D": "alleen bij dure producten"
+      },
+      "correct": "B",
+      "explanation": "De wet geeft basisrechten: deugdelijk product."
+    },
+    {
+      "id": 4019,
+      "chapterId": 4,
+      "text": "Wat is een veelgemaakte fout bij kopen?",
+      "options": {
+        "A": "denken dat je zonder contract niet kunt klagen",
+        "B": "denken dat garantietermijn altijd doorslaggevend is",
+        "C": "denken dat non-conformiteit alleen bij auto’s kan",
+        "D": "denken dat verkoper nooit hoeft te herstellen"
+      },
+      "correct": "B",
+      "explanation": "Wettelijke rechten kunnen langer lopen dan commerciële garantie."
+    },
+    {
+      "id": 4020,
+      "chapterId": 4,
+      "text": "Bij schade naast non-conformiteit kan koper:",
+      "options": {
+        "A": "nooit schadevergoeding vragen",
+        "B": "soms schadevergoeding vragen",
+        "C": "alleen prijsvermindering",
+        "D": "alleen vernietiging"
+      },
+      "correct": "B",
+      "explanation": "Schadevergoeding kan naast andere remedies."
+    },
+    {
+      "id": 4021,
+      "chapterId": 4,
+      "text": "Bij consumentenkoop geldt 'omkering bewijslast' gedurende:",
+      "options": {
+        "A": "2 weken",
+        "B": "6 maanden",
+        "C": "1 jaar",
+        "D": "altijd"
+      },
+      "correct": "B",
+      "explanation": "Eerste 6 maanden."
+    },
+    {
+      "id": 4022,
+      "chapterId": 4,
+      "text": "Welke stelling is juist?",
+      "options": {
+        "A": "De koper bewijst altijd non-conformiteit",
+        "B": "De verkoper bewijst binnen 6 maanden bij consumentenkoop",
+        "C": "Bewijslast bestaat niet",
+        "D": "Bewijslast ligt altijd bij fabrikant"
+      },
+      "correct": "B",
+      "explanation": "Binnen 6 maanden ligt bewijslast bij verkoper."
+    },
+    {
+      "id": 4023,
+      "chapterId": 4,
+      "text": "Een product dat na 4 maanden stuk gaat kan alsnog leiden tot:",
+      "options": {
+        "A": "geen rechten",
+        "B": "recht op herstel/vervanging als het niet deugdelijk is",
+        "C": "automatisch nieuw product",
+        "D": "altijd ontbinding"
+      },
+      "correct": "B",
+      "explanation": "Conformiteit kijkt naar verwachtingen bij normaal gebruik."
+    },
+    {
+      "id": 4024,
+      "chapterId": 4,
+      "text": "Wat is het doel van garantievoorwaarden van bedrijf?",
+      "options": {
+        "A": "wettelijke rechten uitsluiten",
+        "B": "extra voorwaarden bieden, maar niet beperken onder de wet",
+        "C": "koper verplichten",
+        "D": "verkoper beschermen tegen alles"
+      },
+      "correct": "B",
+      "explanation": "Bedrijfsgarantie mag wettelijke rechten niet beperken."
+    },
+    {
+      "id": 4025,
+      "chapterId": 4,
+      "text": "Welke remedie is meestal eerst aangewezen?",
+      "options": {
+        "A": "direct ontbinding",
+        "B": "herstel of vervanging",
+        "C": "direct schadevergoeding",
+        "D": "direct vernietiging"
+      },
+      "correct": "B",
+      "explanation": "Vaak eerst herstel/vervanging."
+    },
+    {
+      "id": 4026,
+      "chapterId": 4,
+      "text": "Non-conformiteit is géén:",
+      "options": {
+        "A": "te late levering",
+        "B": "gebrekkige zaak",
+        "C": "ontbrekende eigenschappen",
+        "D": "afwijking van wat is afgesproken"
+      },
+      "correct": "A",
+      "explanation": "Te late levering is een andere tekortkoming."
+    },
+    {
+      "id": 4027,
+      "chapterId": 4,
+      "text": "Bij een gebrek moet koper doorgaans:",
+      "options": {
+        "A": "direct opzeggen",
+        "B": "verkoper gelegenheid geven te herstellen",
+        "C": "altijd een boete betalen",
+        "D": "niets zeggen"
+      },
+      "correct": "B",
+      "explanation": "Eerst gelegenheid tot herstel."
+    },
+    {
+      "id": 4028,
+      "chapterId": 4,
+      "text": "Wat is een juiste typering?",
+      "options": {
+        "A": "Garantie uit wet kan verder gaan dan commerciële garantie",
+        "B": "Commerciële garantie gaat altijd verder",
+        "C": "Garantie is altijd 3 maanden",
+        "D": "Garantie geldt alleen schriftelijk"
+      },
+      "correct": "A",
+      "explanation": "Wettelijke conformiteit kan verder gaan."
+    },
+    {
+      "id": 4029,
+      "chapterId": 4,
+      "text": "Bij consumentenkoop geldt extra bescherming omdat:",
+      "options": {
+        "A": "consument altijd gelijk heeft",
+        "B": "consument zwakkere partij is",
+        "C": "verkoper altijd fout is",
+        "D": "product altijd gebrekkig is"
+      },
+      "correct": "B",
+      "explanation": "Consumentenbescherming is uitgangspunt."
+    },
+    {
+      "id": 5001,
+      "chapterId": 5,
+      "text": "Onrechtmatige daad is:",
+      "options": {
+        "A": "tekortkoming uit contract",
+        "B": "wettelijke aansprakelijkheid zonder contract",
+        "C": "alleen bij koop",
+        "D": "alleen bij faillissement"
+      },
+      "correct": "B",
+      "explanation": "OD: aansprakelijkheid buiten contract."
+    },
+    {
+      "id": 5002,
+      "chapterId": 5,
+      "text": "Voor OD is vereist:",
+      "options": {
+        "A": "alleen schade",
+        "B": "onrechtmatigheid + toerekenbaarheid + schade + causaliteit + relativiteit",
+        "C": "alleen causaliteit",
+        "D": "alleen verzuim"
+      },
+      "correct": "B",
+      "explanation": "Klassieke vereisten van OD."
+    },
+    {
+      "id": 5003,
+      "chapterId": 5,
+      "text": "Relativiteit betekent:",
+      "options": {
+        "A": "schade is groot",
+        "B": "norm strekt tot bescherming tegen deze schade",
+        "C": "er is altijd contract",
+        "D": "je bent familie"
+      },
+      "correct": "B",
+      "explanation": "Norm moet jouw belang beschermen."
+    },
+    {
+      "id": 5004,
+      "chapterId": 5,
+      "text": "Causaliteit betekent:",
+      "options": {
+        "A": "er is altijd schuld",
+        "B": "verband tussen daad en schade",
+        "C": "er is altijd verzuim",
+        "D": "er is altijd non-conformiteit"
+      },
+      "correct": "B",
+      "explanation": "Schade moet gevolg zijn van de daad."
+    },
+    {
+      "id": 5005,
+      "chapterId": 5,
+      "text": "Schade kan zijn:",
+      "options": {
+        "A": "alleen materieel",
+        "B": "ook immaterieel",
+        "C": "alleen immaterieel",
+        "D": "alleen winst"
+      },
+      "correct": "B",
+      "explanation": "Schade kent meerdere vormen."
+    },
+    {
+      "id": 5006,
+      "chapterId": 5,
+      "text": "Een verkeersongeluk zonder contract valt onder:",
+      "options": {
+        "A": "koop",
+        "B": "onrechtmatige daad",
+        "C": "arbeidsrecht",
+        "D": "huurrecht"
+      },
+      "correct": "B",
+      "explanation": "Geen overeenkomst nodig voor aansprakelijkheid."
+    },
+    {
+      "id": 5007,
+      "chapterId": 5,
+      "text": "Toerekenbaarheid betekent:",
+      "options": {
+        "A": "geen verwijt mogelijk",
+        "B": "wel verwijt of risico-oorzaak bij dader",
+        "C": "altijd overmacht",
+        "D": "altijd garantie"
+      },
+      "correct": "B",
+      "explanation": "Dader kan verantwoordelijk worden gehouden."
+    },
+    {
+      "id": 5008,
+      "chapterId": 5,
+      "text": "OD vs wanprestatie:",
+      "options": {
+        "A": "OD is altijd contractueel",
+        "B": "wanprestatie is tekortkoming uit overeenkomst; OD buiten overeenkomst",
+        "C": "ze zijn hetzelfde",
+        "D": "OD is alleen bij consumenten"
+      },
+      "correct": "B",
+      "explanation": "Kernverschil contract vs buitencontract."
+    },
+    {
+      "id": 5009,
+      "chapterId": 5,
+      "text": "Als schade ook zonder daad was ontstaan:",
+      "options": {
+        "A": "causaliteit ontbreekt",
+        "B": "relativiteit ontbreekt",
+        "C": "er is altijd OD",
+        "D": "er is altijd verzuim"
+      },
+      "correct": "A",
+      "explanation": "Geen causaal verband."
+    },
+    {
+      "id": 5010,
+      "chapterId": 5,
+      "text": "Een voorbeeld van onrechtmatigheid is:",
+      "options": {
+        "A": "levering",
+        "B": "inbreuk op een recht of handelen in strijd met zorgvuldigheid",
+        "C": "betaling",
+        "D": "opzegging"
+      },
+      "correct": "B",
+      "explanation": "OD omvat o.a. schending recht of zorgvuldigheid."
+    },
+    {
+      "id": 5011,
+      "chapterId": 5,
+      "text": "Bij OD is ingebrekestelling:",
+      "options": {
+        "A": "altijd nodig",
+        "B": "niet het kernvereiste",
+        "C": "altijd fataal",
+        "D": "alleen bij koop"
+      },
+      "correct": "B",
+      "explanation": "Ingebrekestelling hoort bij contract/verzuim."
+    },
+    {
+      "id": 5012,
+      "chapterId": 5,
+      "text": "Schadevergoeding bij OD vereist:",
+      "options": {
+        "A": "alleen schade",
+        "B": "ook verband en toerekenbaarheid",
+        "C": "alleen contract",
+        "D": "alleen verklaring"
+      },
+      "correct": "B",
+      "explanation": "Niet alleen schade, ook overige vereisten."
+    },
+    {
+      "id": 5013,
+      "chapterId": 5,
+      "text": "Een valkuil bij OD is:",
+      "options": {
+        "A": "denken dat je altijd contract nodig hebt",
+        "B": "denken dat causaliteit vanzelf spreekt",
+        "C": "denken dat schade niet hoeft",
+        "D": "denken dat relativiteit nooit geldt"
+      },
+      "correct": "B",
+      "explanation": "Causaliteit en relativiteit moeten echt worden onderbouwd."
+    },
+    {
+      "id": 5014,
+      "chapterId": 5,
+      "text": "Zorgvuldigheidsnorm ziet op:",
+      "options": {
+        "A": "alleen schriftelijke regels",
+        "B": "wat maatschappelijk betamelijk is",
+        "C": "alleen wetten",
+        "D": "alleen contract"
+      },
+      "correct": "B",
+      "explanation": "OD kan ook strijd met zorgvuldigheid zijn."
+    },
+    {
+      "id": 5015,
+      "chapterId": 5,
+      "text": "Een aanrijding leidt meestal tot:",
+      "options": {
+        "A": "ontbinding",
+        "B": "schadevergoeding op basis van OD",
+        "C": "koopprijsvermindering",
+        "D": "retentierecht"
+      },
+      "correct": "B",
+      "explanation": "Klassiek OD-voorbeeld."
+    },
+    {
+      "id": 5016,
+      "chapterId": 5,
+      "text": "Als dader geen verwijt treft door overmacht:",
+      "options": {
+        "A": "altijd aansprakelijk",
+        "B": "mogelijk geen toerekenbaarheid",
+        "C": "altijd boete",
+        "D": "altijd curator"
+      },
+      "correct": "B",
+      "explanation": "Overmacht kan toerekenbaarheid wegnemen."
+    },
+    {
+      "id": 5017,
+      "chapterId": 5,
+      "text": "Relativiteit voorkomt dat:",
+      "options": {
+        "A": "alle schade vergoed wordt",
+        "B": "een norm voor ander belang leidt tot vergoeding",
+        "C": "iedereen kan claimen",
+        "D": "schade bestaat"
+      },
+      "correct": "B",
+      "explanation": "Norm moet strekken tot bescherming tegen deze schade."
+    },
+    {
+      "id": 5018,
+      "chapterId": 5,
+      "text": "Bij OD hoeft er géén overeenkomst te zijn omdat:",
+      "options": {
+        "A": "wet ook zonder contract verplichtingen schept",
+        "B": "alleen consumenten beschermd zijn",
+        "C": "er altijd een aanbod is",
+        "D": "er altijd een garantie is"
+      },
+      "correct": "A",
+      "explanation": "Wet creëert verplichting tot schadevergoeding."
+    },
+    {
+      "id": 5019,
+      "chapterId": 5,
+      "text": "Causaal verband kan worden getoetst met:",
+      "options": {
+        "A": "condicio sine qua non",
+        "B": "aanbod en aanvaarding",
+        "C": "incoterms",
+        "D": "paritas creditorum"
+      },
+      "correct": "A",
+      "explanation": "CSQN: zonder daad, geen schade?"
+    },
+    {
+      "id": 5020,
+      "chapterId": 5,
+      "text": "Schade zonder causaliteit geeft:",
+      "options": {
+        "A": "altijd vergoeding",
+        "B": "geen vergoeding",
+        "C": "altijd ontbinding",
+        "D": "altijd vernietiging"
+      },
+      "correct": "B",
+      "explanation": "Zonder causaal verband geen aansprakelijkheid."
+    },
+    {
+      "id": 5021,
+      "chapterId": 5,
+      "text": "OD kan ook spelen naast contract als:",
+      "options": {
+        "A": "schending contract tegelijk een onrechtmatige daad oplevert",
+        "B": "er geen schade is",
+        "C": "er een garantie is",
+        "D": "er is betaald"
+      },
+      "correct": "A",
+      "explanation": "Soms samenloop, maar kern blijft OD-vereisten."
+    },
+    {
+      "id": 5022,
+      "chapterId": 5,
+      "text": "Welke is géén OD-vereiste?",
+      "options": {
+        "A": "onrechtmatigheid",
+        "B": "verzuim",
+        "C": "causaliteit",
+        "D": "schade"
+      },
+      "correct": "B",
+      "explanation": "Verzuim hoort bij contractuele aansprakelijkheid."
+    },
+    {
+      "id": 5023,
+      "chapterId": 5,
+      "text": "Een stelling die klopt:",
+      "options": {
+        "A": "Bij OD moet je altijd eerst een ingebrekestelling sturen",
+        "B": "Bij OD draait het om onrechtmatigheid en schade + verband",
+        "C": "Bij OD is betaling altijd vereist",
+        "D": "Bij OD is een notaris nodig"
+      },
+      "correct": "B",
+      "explanation": "OD kent eigen vereisten."
+    },
+    {
+      "id": 5024,
+      "chapterId": 5,
+      "text": "Als je alleen moreel onjuist handelt zonder normschending:",
+      "options": {
+        "A": "altijd OD",
+        "B": "niet per se OD",
+        "C": "altijd wanprestatie",
+        "D": "altijd non-conformiteit"
+      },
+      "correct": "B",
+      "explanation": "Er moet onrechtmatigheid in juridische zin zijn."
+    },
+    {
+      "id": 5025,
+      "chapterId": 5,
+      "text": "OD gaat vaak over:",
+      "options": {
+        "A": "levering",
+        "B": "schade door handelen of nalaten",
+        "C": "huurprijs",
+        "D": "arbeidstijd"
+      },
+      "correct": "B",
+      "explanation": "Kern: schade door onrechtmatig gedrag."
+    },
+    {
+      "id": 5026,
+      "chapterId": 5,
+      "text": "Een risicoaansprakelijkheid is:",
+      "options": {
+        "A": "aansprakelijkheid zonder schuld in bepaalde gevallen",
+        "B": "altijd contractueel",
+        "C": "alleen bij koop",
+        "D": "altijd uitgesloten"
+      },
+      "correct": "A",
+      "explanation": "Soms aansprakelijk zonder verwijt."
+    },
+    {
+      "id": 5027,
+      "chapterId": 5,
+      "text": "Bij OD moet de benadeelde aantonen:",
+      "options": {
+        "A": "alleen dat hij boos is",
+        "B": "de vereisten (schade, causaliteit etc.)",
+        "C": "alleen dat er contract is",
+        "D": "alleen dat er garantie is"
+      },
+      "correct": "B",
+      "explanation": "Bewijslast ligt meestal bij eiser."
+    },
+    {
+      "id": 5028,
+      "chapterId": 5,
+      "text": "Bij OD kan ook sprake zijn van:",
+      "options": {
+        "A": "immateriële schade",
+        "B": "alleen materiële schade",
+        "C": "geen schade",
+        "D": "alleen boedelschuld"
+      },
+      "correct": "A",
+      "explanation": "Immateriële schade kan worden vergoed in gevallen."
+    },
+    {
+      "id": 5029,
+      "chapterId": 5,
+      "text": "Welke combinatie past bij OD?",
+      "options": {
+        "A": "aanbod + aanvaarding",
+        "B": "onrechtmatigheid + schade + causaliteit",
+        "C": "eigendom + levering",
+        "D": "pand + hypotheek"
+      },
+      "correct": "B",
+      "explanation": "OD-klassiek."
+    },
+    {
+      "id": 5030,
+      "chapterId": 5,
+      "text": "Een voorbeeld van 'handelen in strijd met een wettelijke plicht' is:",
+      "options": {
+        "A": "door rood rijden",
+        "B": "een product kopen",
+        "C": "een arbeidsovereenkomst sluiten",
+        "D": "huur betalen"
+      },
+      "correct": "A",
+      "explanation": "Door rood rijden: schending verkeersnorm."
+    },
+    {
+      "id": 6001,
+      "chapterId": 6,
+      "text": "Productaansprakelijkheid ziet op:",
+      "options": {
+        "A": "schade door gebrekkig product",
+        "B": "te late levering",
+        "C": "ontslag",
+        "D": "huurachterstand"
+      },
+      "correct": "A",
+      "explanation": "Het gaat om schade door een gebrek in een product."
+    },
+    {
+      "id": 6002,
+      "chapterId": 6,
+      "text": "Wie is in beginsel aansprakelijk bij productaansprakelijkheid?",
+      "options": {
+        "A": "alleen de winkelier",
+        "B": "de producent (of importeur in EU)",
+        "C": "alleen de consument",
+        "D": "alleen de curator"
+      },
+      "correct": "B",
+      "explanation": "Aansprakelijkheid ligt primair bij producent/importeur."
+    },
+    {
+      "id": 6003,
+      "chapterId": 6,
+      "text": "Een product is 'gebrekkig' als:",
+      "options": {
+        "A": "het duur is",
+        "B": "het niet de veiligheid biedt die men mag verwachten",
+        "C": "het oud is",
+        "D": "het niet in garantie valt"
+      },
+      "correct": "B",
+      "explanation": "Maatstaf: veiligheidsverwachting."
+    },
+    {
+      "id": 6004,
+      "chapterId": 6,
+      "text": "Welke schade valt typisch onder productaansprakelijkheid?",
+      "options": {
+        "A": "alleen zuivere vermogensschade",
+        "B": "letselschade en zaakschade aan privézaken",
+        "C": "alleen winstderving",
+        "D": "alleen contractschade"
+      },
+      "correct": "B",
+      "explanation": "Vaak letsel en schade aan privézaken."
+    },
+    {
+      "id": 6005,
+      "chapterId": 6,
+      "text": "Een verweer 'state of the art' betekent:",
+      "options": {
+        "A": "product was goedkoop",
+        "B": "men kon het gebrek niet kennen met toenmalige kennis",
+        "C": "product was tweedehands",
+        "D": "slachtoffer is consument"
+      },
+      "correct": "B",
+      "explanation": "Ontwikkelingsrisico: gebrek was niet kenbaar."
+    },
+    {
+      "id": 6006,
+      "chapterId": 6,
+      "text": "Eigen schuld van het slachtoffer leidt tot:",
+      "options": {
+        "A": "altijd volledige aansprakelijkheid",
+        "B": "vermindering van aansprakelijkheid",
+        "C": "geen effect",
+        "D": "nietigheid"
+      },
+      "correct": "B",
+      "explanation": "Eigen schuld kan de schadevergoeding verminderen."
+    },
+    {
+      "id": 6007,
+      "chapterId": 6,
+      "text": "Welke is een typisch uitsluitingsgrond/verweer?",
+      "options": {
+        "A": "dwingende overheidsvoorschriften opgevolgd",
+        "B": "product is populair",
+        "C": "verkoper heeft garantie",
+        "D": "koper klaagt laat"
+      },
+      "correct": "A",
+      "explanation": "Volgen van dwingende voorschriften kan verweer zijn."
+    },
+    {
+      "id": 6008,
+      "chapterId": 6,
+      "text": "Niet-commerciële productie (geen economisch doel) betekent:",
+      "options": {
+        "A": "altijd aansprakelijk",
+        "B": "kan buiten de regeling vallen",
+        "C": "altijd consumentenkoop",
+        "D": "altijd OD"
+      },
+      "correct": "B",
+      "explanation": "Regeling ziet op producten met economisch doel."
+    },
+    {
+      "id": 6009,
+      "chapterId": 6,
+      "text": "Als een product later gebrekkig wordt door verkeerd gebruik:",
+      "options": {
+        "A": "producent altijd aansprakelijk",
+        "B": "producent kan zich verweren (bijv. eigen schuld)",
+        "C": "altijd non-conformiteit",
+        "D": "altijd faillissement"
+      },
+      "correct": "B",
+      "explanation": "Verkeerd gebruik kan aansprakelijkheid beperken."
+    },
+    {
+      "id": 6010,
+      "chapterId": 6,
+      "text": "Welke partij kan naast producent relevant zijn?",
+      "options": {
+        "A": "importeur in EU",
+        "B": "huurder",
+        "C": "werknemer",
+        "D": "bewindvoerder"
+      },
+      "correct": "A",
+      "explanation": "Importeur kan als producent gelden."
+    },
+    {
+      "id": 6011,
+      "chapterId": 6,
+      "text": "Een ontwerpfout kan betekenen:",
+      "options": {
+        "A": "geen gebrek",
+        "B": "gebrek in eindproduct door ontwerp",
+        "C": "alleen verkeerd gebruik",
+        "D": "alleen levering"
+      },
+      "correct": "B",
+      "explanation": "Ontwerpfout kan tot gebrek leiden."
+    },
+    {
+      "id": 6012,
+      "chapterId": 6,
+      "text": "Een product dat gestolen is:",
+      "options": {
+        "A": "valt altijd onder productaansprakelijkheid",
+        "B": "kan een factor zijn bij verweren/uitsluiting afhankelijk van context",
+        "C": "maakt producent altijd aansprakelijk",
+        "D": "maakt niemand aansprakelijk"
+      },
+      "correct": "B",
+      "explanation": "Context bepaalt; niet elke schade is toerekenbaar aan producent."
+    },
+    {
+      "id": 6013,
+      "chapterId": 6,
+      "text": "Productaansprakelijkheid is vaak:",
+      "options": {
+        "A": "schuld-aansprakelijkheid",
+        "B": "risicoaansprakelijkheid (zonder schuld)",
+        "C": "alleen contractueel",
+        "D": "alleen bij koop op afstand"
+      },
+      "correct": "B",
+      "explanation": "Het is grotendeels risicoaansprakelijkheid."
+    },
+    {
+      "id": 6014,
+      "chapterId": 6,
+      "text": "De benadeelde moet aantonen:",
+      "options": {
+        "A": "alleen dat product bestaat",
+        "B": "schade, gebrek en causaal verband",
+        "C": "alleen dat hij consument is",
+        "D": "alleen dat er garantie is"
+      },
+      "correct": "B",
+      "explanation": "Bewijs: schade + gebrek + causaliteit."
+    },
+    {
+      "id": 6015,
+      "chapterId": 6,
+      "text": "Een producent kan aansprakelijkheid beperken door te stellen:",
+      "options": {
+        "A": "product was duur",
+        "B": "gebrek ontstond na in verkeer brengen",
+        "C": "koper is rijk",
+        "D": "verkoper gaf korting"
+      },
+      "correct": "B",
+      "explanation": "Als gebrek pas later ontstaat kan verweer zijn."
+    },
+    {
+      "id": 6016,
+      "chapterId": 6,
+      "text": "Wat betekent 'in het verkeer brengen'?",
+      "options": {
+        "A": "product in afval",
+        "B": "product op de markt brengen",
+        "C": "product repareren",
+        "D": "product vernietigen"
+      },
+      "correct": "B",
+      "explanation": "Moment dat product wordt verhandeld/geleverd."
+    },
+    {
+      "id": 6017,
+      "chapterId": 6,
+      "text": "Dwingende voorschriften-verweer ziet op:",
+      "options": {
+        "A": "vrijwillige normen",
+        "B": "verplichte overheidseisen",
+        "C": "garantie",
+        "D": "reclame"
+      },
+      "correct": "B",
+      "explanation": "Volgen van verplichte eisen kan verweer opleveren."
+    },
+    {
+      "id": 6018,
+      "chapterId": 6,
+      "text": "Als een producent kan bewijzen dat hij het product niet heeft vervaardigd:",
+      "options": {
+        "A": "altijd aansprakelijk",
+        "B": "kan dat een verweer zijn",
+        "C": "altijd non-conformiteit",
+        "D": "altijd wanprestatie"
+      },
+      "correct": "B",
+      "explanation": "Identiteitsverweer kan spelen."
+    },
+    {
+      "id": 6019,
+      "chapterId": 6,
+      "text": "De term 'gebrekkig' gaat over:",
+      "options": {
+        "A": "prijs",
+        "B": "veiligheid",
+        "C": "kleur",
+        "D": "merk"
+      },
+      "correct": "B",
+      "explanation": "Veiligheid is kern."
+    },
+    {
+      "id": 6020,
+      "chapterId": 6,
+      "text": "Schade aan zakelijke inventaris van een bedrijf valt:",
+      "options": {
+        "A": "altijd onder regeling",
+        "B": "vaak niet (regeling ziet op privézaken), afhankelijk van wet",
+        "C": "nooit schade",
+        "D": "altijd onder huurrecht"
+      },
+      "correct": "B",
+      "explanation": "Regeling richt zich vooral op privézaakschade/letsel."
+    },
+    {
+      "id": 6021,
+      "chapterId": 6,
+      "text": "Een producent die het gebrek niet kon weten (ontwikkelingsrisico) kan:",
+      "options": {
+        "A": "nooit aansprakelijk zijn",
+        "B": "mogelijk een verweer hebben",
+        "C": "altijd aansprakelijk",
+        "D": "alleen bij consumentenkoop"
+      },
+      "correct": "B",
+      "explanation": "State of the art kan uitsluiten."
+    },
+    {
+      "id": 6022,
+      "chapterId": 6,
+      "text": "Als slachtoffer het product bewust verkeerd gebruikt:",
+      "options": {
+        "A": "geen invloed",
+        "B": "eigen schuld kan zwaar wegen",
+        "C": "producent altijd aansprakelijk",
+        "D": "altijd ontbinding"
+      },
+      "correct": "B",
+      "explanation": "Eigen schuld/verkeerd gebruik."
+    },
+    {
+      "id": 6023,
+      "chapterId": 6,
+      "text": "Productaansprakelijkheid is niet hetzelfde als:",
+      "options": {
+        "A": "non-conformiteit",
+        "B": "contractuele garantie",
+        "C": "onrechtmatige daad",
+        "D": "alle drie"
+      },
+      "correct": "D",
+      "explanation": "Het is een eigen wettelijke regeling, naast andere grondslagen."
+    },
+    {
+      "id": 6024,
+      "chapterId": 6,
+      "text": "Een verweer 'niet-commercieel' ziet op:",
+      "options": {
+        "A": "geen economisch doel",
+        "B": "alleen consumenten",
+        "C": "alleen B2B",
+        "D": "alleen import"
+      },
+      "correct": "A",
+      "explanation": "Geen economisch doel kan buiten regeling vallen."
+    },
+    {
+      "id": 6025,
+      "chapterId": 6,
+      "text": "Bij productaansprakelijkheid is een contract:",
+      "options": {
+        "A": "altijd vereist",
+        "B": "niet vereist",
+        "C": "altijd schriftelijk",
+        "D": "altijd notarieel"
+      },
+      "correct": "B",
+      "explanation": "Het is buitencontractueel."
+    },
+    {
+      "id": 6026,
+      "chapterId": 6,
+      "text": "Een product dat na levering door consument wordt aangepast:",
+      "options": {
+        "A": "producent altijd aansprakelijk",
+        "B": "kan verweer opleveren (gebrek door wijziging)",
+        "C": "altijd garantie",
+        "D": "altijd conform"
+      },
+      "correct": "B",
+      "explanation": "Wijziging kan causaliteit/gebrek breken."
+    },
+    {
+      "id": 6027,
+      "chapterId": 6,
+      "text": "Welke factor is cruciaal naast gebrek?",
+      "options": {
+        "A": "dienstjaren",
+        "B": "causaal verband",
+        "C": "opzegtermijn",
+        "D": "bestemmingsplan"
+      },
+      "correct": "B",
+      "explanation": "Causaal verband tussen gebrek en schade."
+    },
+    {
+      "id": 6028,
+      "chapterId": 6,
+      "text": "Een 'eindproducent' kan aansprakelijk zijn bij:",
+      "options": {
+        "A": "ontwerpeisen die tot fout leiden",
+        "B": "huurproblemen",
+        "C": "loonachterstand",
+        "D": "pandrecht"
+      },
+      "correct": "A",
+      "explanation": "Ontwerpfout in eindproduct."
+    },
+    {
+      "id": 6029,
+      "chapterId": 6,
+      "text": "Welke is géén typisch verweer?",
+      "options": {
+        "A": "state of the art",
+        "B": "dwingende voorschriften",
+        "C": "eigen schuld",
+        "D": "opschorting"
+      },
+      "correct": "D",
+      "explanation": "Opschorting hoort bij contract."
+    },
+    {
+      "id": 7001,
+      "chapterId": 7,
+      "text": "Arbeidsrecht gaat over:",
+      "options": {
+        "A": "koopovereenkomsten",
+        "B": "regels over arbeid voor een ander",
+        "C": "faillissementsverdeling",
+        "D": "bestemmingsplan"
+      },
+      "correct": "B",
+      "explanation": "Arbeidsrecht regelt arbeid in dienst van een ander."
+    },
+    {
+      "id": 7002,
+      "chapterId": 7,
+      "text": "Collectief arbeidsrecht betreft:",
+      "options": {
+        "A": "relatie werknemer-werkgever individueel",
+        "B": "belangen van groepen via CAO",
+        "C": "koop en verkoop",
+        "D": "huur"
+      },
+      "correct": "B",
+      "explanation": "CAO en sociale partners."
+    },
+    {
+      "id": 7003,
+      "chapterId": 7,
+      "text": "Individueel arbeidsrecht betreft:",
+      "options": {
+        "A": "CAO-onderhandelingen",
+        "B": "relatie tussen specifieke werkgever en werknemer",
+        "C": "octrooi",
+        "D": "hypotheek"
+      },
+      "correct": "B",
+      "explanation": "Individuele arbeidsovereenkomst."
+    },
+    {
+      "id": 7004,
+      "chapterId": 7,
+      "text": "Welke is géén manier om arbeid in te schakelen?",
+      "options": {
+        "A": "zzp via opdracht/aanneming",
+        "B": "uitzendkracht",
+        "C": "arbeidsovereenkomst",
+        "D": "pandrecht"
+      },
+      "correct": "D",
+      "explanation": "Pandrecht is zekerheidsrecht, geen arbeidsvorm."
+    },
+    {
+      "id": 7005,
+      "chapterId": 7,
+      "text": "Aanneming van werk is:",
+      "options": {
+        "A": "niet-stoffelijke arbeid",
+        "B": "stoffelijk werk tot stand brengen tegen prijs",
+        "C": "alleen bij ontslag",
+        "D": "alleen bij koop"
+      },
+      "correct": "B",
+      "explanation": "Stoffelijk = fysiek werk (bijv. bouwen)."
+    },
+    {
+      "id": 7006,
+      "chapterId": 7,
+      "text": "Overeenkomst van opdracht is:",
+      "options": {
+        "A": "stoffelijk werk",
+        "B": "niet-stoffelijke diensten (bijv. jurist/accountant)",
+        "C": "huur",
+        "D": "koop"
+      },
+      "correct": "B",
+      "explanation": "Opdracht: diensten, geen stoffelijk werk."
+    },
+    {
+      "id": 7007,
+      "chapterId": 7,
+      "text": "Ontslag via kantonrechter heet:",
+      "options": {
+        "A": "vernietiging",
+        "B": "ontbinding",
+        "C": "verrekening",
+        "D": "levering"
+      },
+      "correct": "B",
+      "explanation": "Rechter kan arbeidsovereenkomst ontbinden."
+    },
+    {
+      "id": 7008,
+      "chapterId": 7,
+      "text": "Ontslaggronden (voorbeeld) zijn o.a.:",
+      "options": {
+        "A": "non-conformiteit",
+        "B": "verstoorde arbeidsverhouding",
+        "C": "pandrecht",
+        "D": "surseance"
+      },
+      "correct": "B",
+      "explanation": "Verstoorde arbeidsrelatie kan grond zijn."
+    },
+    {
+      "id": 7009,
+      "chapterId": 7,
+      "text": "Bij ontslag geldt vaak:",
+      "options": {
+        "A": "werkgever hoeft niets te bewijzen",
+        "B": "dossiervorming is belangrijk",
+        "C": "geen procedure",
+        "D": "altijd direct"
+      },
+      "correct": "B",
+      "explanation": "Werkgever moet onderbouwen; dossier helpt."
+    },
+    {
+      "id": 7010,
+      "chapterId": 7,
+      "text": "Werkgever moet werknemer meestal:",
+      "options": {
+        "A": "nooit een kans geven",
+        "B": "kans geven om te verbeteren",
+        "C": "altijd meteen ontslaan",
+        "D": "altijd overplaatsen"
+      },
+      "correct": "B",
+      "explanation": "Verbeterkans is vaak vereist."
+    },
+    {
+      "id": 7011,
+      "chapterId": 7,
+      "text": "Transitievergoeding is vaak verschuldigd als:",
+      "options": {
+        "A": "werknemer langer dan 2 jaar in dienst was",
+        "B": "werknemer 1 week in dienst was",
+        "C": "bij elke opdracht",
+        "D": "bij elke koop"
+      },
+      "correct": "A",
+      "explanation": "Na 2 jaar dienstverband vaak transitievergoeding."
+    },
+    {
+      "id": 7012,
+      "chapterId": 7,
+      "text": "Transitievergoeding is (basis):",
+      "options": {
+        "A": "1/3 maandsalaris per dienstjaar",
+        "B": "1 maandsalaris per maand",
+        "C": "alleen bij faillissement",
+        "D": "alleen bij zzp"
+      },
+      "correct": "A",
+      "explanation": "Hoofdregel: 1/3 per dienstjaar (met varianten)."
+    },
+    {
+      "id": 7013,
+      "chapterId": 7,
+      "text": "Ontslag op staande voet vereist:",
+      "options": {
+        "A": "geen reden",
+        "B": "dringende reden",
+        "C": "fatale termijn",
+        "D": "pandrecht"
+      },
+      "correct": "B",
+      "explanation": "Dringende reden is vereist."
+    },
+    {
+      "id": 7014,
+      "chapterId": 7,
+      "text": "Voorbeelden dringende reden:",
+      "options": {
+        "A": "diefstal of dronkenschap",
+        "B": "non-conformiteit",
+        "C": "bestemmingsplan",
+        "D": "hypotheek"
+      },
+      "correct": "A",
+      "explanation": "Diefstal/dronkenschap kunnen dringende reden zijn."
+    },
+    {
+      "id": 7015,
+      "chapterId": 7,
+      "text": "Een werknemer kan ook ontslag op staande voet nemen bij:",
+      "options": {
+        "A": "mishandeling of geen loonbetaling",
+        "B": "te late levering",
+        "C": "koopprijs",
+        "D": "octrooi"
+      },
+      "correct": "A",
+      "explanation": "Ook werknemer kan dringende reden hebben."
+    },
+    {
+      "id": 7016,
+      "chapterId": 7,
+      "text": "Een uitzendkracht werkt via:",
+      "options": {
+        "A": "arbeidsovereenkomst met opdrachtgever",
+        "B": "uitzendbureau als werkgever",
+        "C": "hypotheekhouder",
+        "D": "curator"
+      },
+      "correct": "B",
+      "explanation": "Uitzendbureau is doorgaans formele werkgever."
+    },
+    {
+      "id": 7017,
+      "chapterId": 7,
+      "text": "CAO-afspraken worden gemaakt door:",
+      "options": {
+        "A": "rechter",
+        "B": "sociale partners (werkgevers/werknemersorganisaties)",
+        "C": "curator",
+        "D": "notaris"
+      },
+      "correct": "B",
+      "explanation": "Sociale partners sluiten CAO."
+    },
+    {
+      "id": 7018,
+      "chapterId": 7,
+      "text": "Bij 'verzuim' gaat het om:",
+      "options": {
+        "A": "arbeidstijd",
+        "B": "tekortkoming en ingebrekestelling",
+        "C": "merkregistratie",
+        "D": "huurprijs"
+      },
+      "correct": "B",
+      "explanation": "Verzuim is contractueel begrip (ook in arbeidsrecht soms relevant)."
+    },
+    {
+      "id": 7019,
+      "chapterId": 7,
+      "text": "Een valkuil bij zzp is:",
+      "options": {
+        "A": "denken dat het altijd arbeidsovereenkomst is",
+        "B": "verwarren opdracht met arbeidsovereenkomst",
+        "C": "denken dat CAO altijd geldt",
+        "D": "denken dat ontslag op staande voet onmogelijk is"
+      },
+      "correct": "B",
+      "explanation": "Opdracht ≠ arbeidsovereenkomst."
+    },
+    {
+      "id": 7020,
+      "chapterId": 7,
+      "text": "Arbeidsovereenkomst kenmerkt zich door:",
+      "options": {
+        "A": "loon, arbeid en gezag",
+        "B": "pand, hypotheek, beslag",
+        "C": "koop, levering, betaling",
+        "D": "huur, pacht, lease"
+      },
+      "correct": "A",
+      "explanation": "Drie kerncriteria: arbeid, loon, gezag."
+    },
+    {
+      "id": 7021,
+      "chapterId": 7,
+      "text": "Gezagsverhouding betekent:",
+      "options": {
+        "A": "werknemer bepaalt alles",
+        "B": "werkgever geeft instructies/leiding",
+        "C": "geen afspraken",
+        "D": "altijd CAO"
+      },
+      "correct": "B",
+      "explanation": "Gezag is kern van arbeidsovereenkomst."
+    },
+    {
+      "id": 7022,
+      "chapterId": 7,
+      "text": "Bij ontbinding via kantonrechter geldt:",
+      "options": {
+        "A": "altijd geen vergoeding",
+        "B": "vaak transitievergoeding mogelijk",
+        "C": "altijd boete",
+        "D": "altijd nietig"
+      },
+      "correct": "B",
+      "explanation": "Transitievergoeding kan spelen."
+    },
+    {
+      "id": 7023,
+      "chapterId": 7,
+      "text": "Bij opzegging via UWV gaat het vaak om:",
+      "options": {
+        "A": "bedrijfseconomische redenen/ langdurige ziekte",
+        "B": "non-conformiteit",
+        "C": "octrooi",
+        "D": "huur"
+      },
+      "correct": "A",
+      "explanation": "UWV-route bij bedrijfseconomisch of langdurig ziek."
+    },
+    {
+      "id": 7024,
+      "chapterId": 7,
+      "text": "Dossiervorming is vooral belangrijk bij:",
+      "options": {
+        "A": "koopcontract",
+        "B": "ontslag wegens functioneren/verwijtbaar handelen",
+        "C": "pandrecht",
+        "D": "surseance"
+      },
+      "correct": "B",
+      "explanation": "Onderbouwing richting rechter/UWV."
+    },
+    {
+      "id": 7025,
+      "chapterId": 7,
+      "text": "Een verstoorde arbeidsverhouding betekent:",
+      "options": {
+        "A": "altijd herstel mogelijk",
+        "B": "zodanig verstoord dat voortzetting niet redelijk is",
+        "C": "altijd non-conform",
+        "D": "altijd garantie"
+      },
+      "correct": "B",
+      "explanation": "Juridische grond voor ontbinding."
+    },
+    {
+      "id": 7026,
+      "chapterId": 7,
+      "text": "Arbeidsovereenkomst opzeggen door werkgever kan:",
+      "options": {
+        "A": "altijd zonder reden",
+        "B": "alleen met wettelijke grond en procedure",
+        "C": "nooit",
+        "D": "alleen via notaris"
+      },
+      "correct": "B",
+      "explanation": "Ontslagbescherming: grond + route."
+    },
+    {
+      "id": 7027,
+      "chapterId": 7,
+      "text": "Een werknemer heeft bij opzegging:",
+      "options": {
+        "A": "geen bescherming",
+        "B": "bescherming via regels en soms vergoedingen",
+        "C": "alleen recht op reclame",
+        "D": "recht op paritas"
+      },
+      "correct": "B",
+      "explanation": "Arbeidsrecht biedt bescherming."
+    },
+    {
+      "id": 7028,
+      "chapterId": 7,
+      "text": "Een 'overeenkomst van opdracht' past bij:",
+      "options": {
+        "A": "accountant die advies geeft",
+        "B": "metselaar die muur bouwt",
+        "C": "werknemer in loondienst",
+        "D": "uitzendkracht"
+      },
+      "correct": "A",
+      "explanation": "Advies/diensten: opdracht."
+    },
+    {
+      "id": 7029,
+      "chapterId": 7,
+      "text": "Aanneming van werk past bij:",
+      "options": {
+        "A": "juridisch advies",
+        "B": "tuin aanleggen",
+        "C": "CAO sluiten",
+        "D": "loonstrook"
+      },
+      "correct": "B",
+      "explanation": "Stoffelijk werk: tuin/huis."
+    },
+    {
+      "id": 7030,
+      "chapterId": 7,
+      "text": "Ontslag op staande voet moet:",
+      "options": {
+        "A": "jaren later",
+        "B": "onverwijld worden gegeven en gemotiveerd",
+        "C": "alleen schriftelijk via notaris",
+        "D": "alleen met UWV"
+      },
+      "correct": "B",
+      "explanation": "Onverwijld + dringende reden + mededeling."
+    }
+  ]
+}
